@@ -12,5 +12,5 @@ class TestCalculator(unittest.TestCase):
     def test_multiplication(self):
         self.assertEqual(multiply(5, 5), 25)
 
-if _name_ == "_main_":
+if __main___name__ == "__main__":
     unittest.main()
